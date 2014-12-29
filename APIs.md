@@ -4,7 +4,7 @@ GlyphX provides RESTful APIs for accessing all the functions.  [Here](http://www
 * Everything is an asset and has its proper place in the API.  That proper place is ```http://<base url>/<optional parent>/asset/```.  Typically that represents a collection of assets that you have access to.  For example, ```http://glyphx.io/forms/``` represents the collection of forms
 * If you want to identify a specific member of a collection, you do it as follows ```http://<url to collection>/<id>.  For example if you want to access a specific form you will do it as 
 
-    ```http://glyphx.io/forms/57ahdj7jh6khsdf9kah76788```
+    http://glyphx.io/forms/57ahdj7jh6khsdf9kah76788
 
 * Like all well behaved REST services GlyphX understands some _verbs_.  The following verbs will be supported by most assets
     - GET - This is a read operation.  If you do it on a collection, you will get a list of objects, if you do it on an object you will get the JSON representation of the object
