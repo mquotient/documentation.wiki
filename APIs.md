@@ -14,4 +14,15 @@ GlyphX provides RESTful APIs for accessing all the functions.  [Here](http://www
 * All requests will responded by the standard [HTTP Status Codes](http://www.w3.org/Protocols/rfc2616/rfc2616-sec10.html).  For most cases, watch for ```HTTP OK``` or ```HTTP ACCEPTED``` for success
 * All response and error data will be JSON and the structure will vary according to the API
 
+#Authentication
+While using GlyphX some of (in fact most of) the APIs requires an authentication.  This simply means that you need to attach an authentication token with every request.  You receive an authentication token when you login successfully.  Login is done using a ```POST``` request to http://<baseurl>/login/ with the username and password.  The response will contain the token which has to be attached to every further request.  The token is valid either for a specified duration or till you logout by ```POST```ing to http://<base url>/logout/.
 
+Once you are logged in, all future requests will be screened through two authentication mechanisms
+## Access Authentication ##
+AccessAuth screens to check if the user making the request has the required access to the asset requested.  In a real world example, if a user requested to see the results of a form, the system will check if she should be able to perform the specified action on it.  Access is defined through ```Teams``` and ```Accounts```.  An account is an enterprise subscribing to GlyphX service.  Accounts will have multiple teams which are groups of users.  **Teams own Assets**.  So an access screening is simply checking if the user belongs to a team with the required access to the asset.  
+
+## Function Authentication ##
+FuctionAuth handles the **type** of access that the user(or Team) should have.  It uses the magic of REST by using the _verb_ (POST, GET, DELETE, PUT) to understand the type of action to be performed.  Each team will be allowed only certain(or all) actions on assets.
+
+## Puttin AccessAuth and FunctionAuth to Work###
+For GlyphX customers this allows for very detailed and flexible access controls.  They can create teams with differing access of various assets and add users to it.  Users can belong to multiple teams.  So we can have a user whose only function is to scan and create forms.  She can belong to all the teams and therefore able to create forms for all the teams.  But she will not be able to see the results of a single scan since the only access will be of type create (```POST```)
