@@ -41,7 +41,7 @@ The login is done using
  POST /login/
 ```
 
-** Headers **
+**Headers**
 
 For web requests
 
