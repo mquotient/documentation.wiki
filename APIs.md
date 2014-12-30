@@ -42,6 +42,7 @@ The login is done using
 ```
 
 ** Headers **
+
 For web requests
 
 ```
