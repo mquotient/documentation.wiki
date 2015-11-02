@@ -12,9 +12,9 @@ GlyphX provides RESTful APIs for accessing all the functions.  [Here](http://www
 * All requests will responded by the standard [HTTP Status Codes](http://www.w3.org/Protocols/rfc2616/rfc2616-sec10.html).  For most cases, watch for `200 OK` or `202 ACCEPTED` for success
 * All response and error data will be JSON and the structure will vary according to the API
 
-<!-- toc -->
+## Table of Contents
 
-* [Install](#install)
+* [Authentication](authentication)
 * [Usage](#usage)
 * [API](#api)
   - [toc.json](#tocjson)
