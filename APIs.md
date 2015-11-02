@@ -11,3 +11,25 @@ GlyphX provides RESTful APIs for accessing all the functions.  [Here](http://www
     - `DELETE` - This is a delete operation.  You have to operate this on a specific object of a collection and it will be deleted
 * All requests will responded by the standard [HTTP Status Codes](http://www.w3.org/Protocols/rfc2616/rfc2616-sec10.html).  For most cases, watch for `200 OK` or `202 ACCEPTED` for success
 * All response and error data will be JSON and the structure will vary according to the API
+
+<!-- toc -->
+
+* [Install](#install)
+* [Usage](#usage)
+* [API](#api)
+  - [toc.json](#tocjson)
+  - [toc.insert](#tocinsert)
+  - [Utility functions](#utility-functions)
+* [Options](#options)
+  - [options.append](#optionsappend)
+  - [options.filter](#optionsfilter)
+  - [options.bullets](#optionsbullets)
+  - [options.maxdepth](#optionsmaxdepth)
+  - [options.firsth1](#optionsfirsth1)
+* [Related projects](#related-projects)
+* [Running tests](#running-tests)
+* [Contributing](#contributing)
+* [Author](#author)
+* [License](#license)
+
+<!-- tocstop -->
