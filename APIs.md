@@ -15,7 +15,7 @@ GlyphX provides RESTful APIs for accessing all the functions.  [Here](http://www
 ## Table of Contents
 
 * [Authentication](authentication)
-  - [Login](Login-and-Logout#Login)
-  - [Logout](Login-and-Logout#Logout)
+  - [Login](Login-and-Logout#login)
+  - [Logout](Login-and-Logout#logout)
 
 <!-- tocstop -->
