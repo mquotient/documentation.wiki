@@ -43,3 +43,5 @@ Content-Type: application/json
     "teams": ["5481ce70db4d08071795ca59"] 
 }
 ```
+
+## Logout ##
