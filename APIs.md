@@ -22,6 +22,10 @@ GlyphX provides RESTful APIs for accessing all the functions.  [Here](http://www
   - [Login](Login-and-Logout#login)
   - [Logout](Login-and-Logout#logout)
 * [Forms](forms)
+  - [List Forms](forms#list-forms)
+  - [Detail Form](forms#detail-forms)
+  - [Create](forms#create)
+  - [Delete](forms#delete)
 
 
 <!-- tocstop -->
