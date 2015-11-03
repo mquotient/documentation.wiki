@@ -12,8 +12,10 @@ GlyphX provides RESTful APIs for accessing all the functions.  [Here](http://www
 * All requests will responded by the standard [HTTP Status Codes](http://www.w3.org/Protocols/rfc2616/rfc2616-sec10.html).  For most cases, watch for `200 OK` or `202 ACCEPTED` for success
 * All response and error data will be JSON and the structure will vary according to the API
 
-## Table of Contents
 
+
+## Table of Contents
+* [Views](views)
 * [Authentication](authentication)
   - [Login](Login-and-Logout#login)
   - [Logout](Login-and-Logout#logout)
