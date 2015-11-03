@@ -12,7 +12,13 @@ GET /forms/
 [List view](views#list-view]
 
 ### Headers ###
+**For Session Auth
 ```
 Content-Type=application/json
 sessionid=<valid sessionid>
+```
+
+**For Basic Auth
+```
+Content-Type=application/json
 ```

@@ -7,11 +7,17 @@ An introduction to basic auth can be found [here](https://en.wikipedia.org/wiki/
 
 ## Session Auth
 In this auth method, the authentication is done in two steps
-1. A login is performed using the given credentials (username and password).  The response will include a session ID
+
+1. A login is performed using the given credentials (username and password).  The response will include a session ID in the body under a key `session_key`
 2. All further request will be accompanied by the session ID which will authenticate the request.
 3. A logout request is performed when the task is over and the session ID will be invalidated
 
 Login is done using a `POST` request to `http://<baseurl>/login/` with the username and password.  The response will contain the token which has to be attached to every further request.  The token is valid either for a specified duration or till you logout by `POST`ing to `http://<base url>/logout/`.
+ 
+In order to authenticate the API attach a valid session ID as a header
+```
+sessionid=<session ID>
+```
 
 Once you are logged in, all future requests will be screened through two authentication mechanisms
 ## Access Authentication ##
