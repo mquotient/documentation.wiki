@@ -6,28 +6,19 @@ The login is done using
  POST /login/
 ```
 
-**Headers**
-
-For web requests
-
-```
-Content-Type=text/html
-```
-
-For applications and ajax
-
+### Headers ###
 ```
 Content-Type=application/json
 ```
 
-**Parameters**
+### Parameters###
 
 | Name    | Type   | Description          |
 |---------|--------|----------------------|
 |username | string | Username of the user |
 |password | string | Password of the user |
 
-**Response**
+### Response ###
 
 ```
 Status Code: 200 
@@ -53,35 +44,16 @@ Depending on the `Content-Type` the reponse may be a `200 OK` or a `302 Redirect
  POST /logout/
 ```
 
-**Headers**
-
-For web requests
-
-```
-Content-Type=text/html
-```
-
-For applications and ajax
-
+### Headers ###
 ```
 Content-Type=application/json
 ```
 
-**Parameters**
+### Parameters ###
 None
 
-**Response**
+### Response ###
 
-For web requests
-```
-Status Code: 302
-Date: Mon, 29 Dec 2014 14:12:03 GMT 
-Server: WSGIServer/0.1 Python/2.7.6 
-Content-Type: text/html
-Location: https://glyphx.in/login/?next=/
-```
-
-For applications and ajax
 ```
 Status Code: 200
 Date: Mon, 29 Dec 2014 14:12:03 GMT 
